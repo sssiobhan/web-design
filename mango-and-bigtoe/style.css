@@ -1,0 +1,329 @@
+/* CSS reset: every element starts with no margin and no padding,
+   and widths include the border and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* the whole page: a soft watercolor wash is the background picture,
+   filling the whole screen, with a soft pale color behind it */
+body {
+  background-color: #eef0e9;
+  background-image: url("assets/bg-wash.jpg");
+  background-size: cover;
+  background-position: center top;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  color: #484a4a;
+}
+
+/* the one big box the whole page sits in, centered with margin auto
+   and wide enough to fill the screen, with a big ornate sage frame
+   around it. It is relative, so the corner stars can sit on it */
+.page {
+  position: relative;
+  width: 94%;
+  max-width: 1150px;
+  margin: 28px auto;
+  padding: 34px;
+  background-color: #fffdf4;
+  border: 12px double #2f6b3a;
+  border-radius: 18px;
+  box-shadow: 0 0 34px #2f6b3a;
+}
+
+/* the little star ornaments in the top corners of the page frame,
+   sitting on top of the frame */
+.corner {
+  position: absolute;
+  top: 14px;
+  z-index: 2;
+  color: #2f6b3a;
+  font-size: 22px;
+}
+
+/* the left corner star */
+.corner-left {
+  left: 18px;
+}
+
+/* the right corner star */
+.corner-right {
+  right: 18px;
+}
+
+/* the main title, in a fancy script font */
+h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: 58px;
+  color: #9e3b32;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+/* the little divider under the title */
+.divider {
+  text-align: center;
+  color: #2f6b3a;
+  font-size: 20px;
+  letter-spacing: 12px;
+  margin-bottom: 8px;
+}
+
+/* the section headings sit in pale green boxes with deep green frames */
+h2 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #274435;
+  background-color: #e7f0e0;
+  border: 3px double #2f6b3a;
+  border-radius: 10px;
+  padding: 8px 14px;
+  margin: 24px 0 12px 0;
+  text-align: center;
+}
+
+/* normal paragraphs get some breathing room, centered */
+p {
+  margin: 10px 0;
+  line-height: 1.55;
+  text-align: center;
+}
+
+/* links anywhere on the page wear the page colors, not plain
+   browser blue: maroon words with a soft rust underline */
+a {
+  color: #9e3b32;
+  text-decoration: none;
+  border-bottom: 1px solid #c46a4a;
+}
+
+/* a link lights up softly when the mouse is over it */
+a:hover {
+  color: #274435;
+  background-color: #f7efe0;
+}
+
+/* the navigation bar at the top, with its buttons spread out
+   across the whole width of the page */
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 14px 0 4px 0;
+}
+
+/* each navigation link is a neat pill-shaped button, and flex
+   stretches them all to the same size */
+.topnav a {
+  display: inline-block;
+  flex: 1;
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #274435;
+  background-color: #e7f0e0;
+  border: 2px solid #2f6b3a;
+  border-radius: 999px;
+  padding: 6px 18px;
+  margin: 0;
+}
+
+/* a navigation button turns maroon when the mouse is over it */
+.topnav a:hover {
+  background-color: #9e3b32;
+  color: #fffdf4;
+}
+
+/* the two photos sit side by side in a row, centered on the page */
+.photo-row {
+  display: flex;
+  justify-content: center;
+  margin: 18px 0;
+}
+
+/* pictures are block elements, not inline */
+img {
+  display: block;
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+/* the main photo has no box around it: the oval frame on
+   the photo itself is the frame. This just holds the photo and
+   its caption in place */
+.photo-main {
+  margin-right: 24px;
+  text-align: center;
+}
+
+/* the main photo is big, tall like the photo itself, so the
+   birds are not cropped down to a slice. The photo itself sits
+   in an oval deep green frame, like an old baroque picture
+   frame, with soft gold rings around it */
+.photo-main img {
+  width: 380px;
+  height: 470px;
+  object-fit: cover;
+  object-position: center top;
+  margin: 0 auto;
+  border: 12px double #2f6b3a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px #f3e9cf, 0 0 0 8px #2f6b3a, 0 8px 18px #7ba05b;
+}
+
+/* the portrait has no box around it either, so the two photos
+   match: just the oval gold frames on the page */
+.photo-portrait {
+  text-align: center;
+}
+
+/* the portrait is the same big size as the main photo, in the
+   same oval deep green frame with gold rings, and a little bit see-through */
+.photo-portrait img {
+  width: 380px;
+  height: 470px;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.9;
+  margin: 0 auto;
+  border: 12px double #2f6b3a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px #f3e9cf, 0 0 0 8px #2f6b3a, 0 8px 18px #7ba05b;
+}
+
+/* captions sit under the photos, centered, in the italic of the
+   same font so they feel like captions */
+figcaption {
+  margin-top: 10px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  text-align: center;
+}
+
+/* the intro line gets its own soft pale green box */
+.intro {
+  background-color: #e7f0e0;
+  border: 3px double #2f6b3a;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+
+/* the list of things the birds say, in a soft cream box, centered.
+   The words start high in the box, with less room above them */
+.say-box {
+  border: 3px solid #c46a4a;
+  border-radius: 10px;
+  padding: 6px 14px 14px 14px;
+  margin: 18px 0;
+  background-color: #f7efe0;
+  text-align: center;
+}
+
+/* the first line of the say box has no extra room above it */
+.say-box p {
+  margin-top: 0;
+}
+
+/* the lists sit in the middle of their box as one block, but
+   inside the block the bullets line up in one straight column */
+.say-box ul, .refs ul {
+  display: inline-block;
+  text-align: left;
+  padding-left: 22px;
+  margin: 6px 0;
+}
+
+/* the musical notes at the top of the sound box, in the same
+   size and color as the text in the other pale green boxes */
+.sound-notes {
+  color: #274435;
+  font-size: 20px;
+  letter-spacing: 10px;
+  margin: 0 0 8px 0;
+}
+
+/* the audio player sits in a pale green box too, with its text in the
+   same font, size and color as the text in the other pale green boxes */
+.audio-box {
+  border: 3px double #2f6b3a;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 18px 0;
+  background-color: #e7f0e0;
+  color: #274435;
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* the caption inside the sound box uses the heading font too */
+.audio-box figcaption {
+  font-family: "Quicksand", sans-serif;
+}
+
+/* the references box is a set height and scrolls if the list is long,
+   with its text centered */
+.refs {
+  height: 110px;
+  overflow: auto;
+  border: 3px double #2f6b3a;
+  border-radius: 10px;
+  padding: 12px;
+  background-color: #fdfdfa;
+  text-align: center;
+}
+
+/* the credits line at the bottom, in the italic of the same font */
+.credits {
+  margin-top: 22px;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+
+/* on the other pages the photos and videos sit in plain figures,
+   and those figures wear a green frame on white, like a picture
+   on a wall. The home page photos and the sound box keep their
+   own looks, so they are left out of this rule */
+figure:not(.photo-main):not(.photo-portrait):not(.audio-box) {
+  border: 3px solid #2f6b3a;
+  border-radius: 14px;
+  background-color: #ffffff;
+  padding: 12px;
+  margin: 18px 0;
+  text-align: center;
+}
+
+/* videos never stick out past the box they sit in */
+video {
+  max-width: 100%;
+}
+
+/* the banner on the behavior page, in the same pale green box
+   style as the section headings */
+.behavior-banner {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #274435;
+  background-color: #e7f0e0;
+  border: 3px double #2f6b3a;
+  border-radius: 10px;
+  padding: 8px 14px;
+  margin: 24px 0 12px 0;
+  text-align: center;
+}
+
+/* the end card on the about page, big and fancy like the end
+   of an old French movie */
+.fin {
+  font-family: "Great Vibes", cursive;
+  font-size: 96px;
+  color: #9e3b32;
+  text-align: center;
+}

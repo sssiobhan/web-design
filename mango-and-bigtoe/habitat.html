@@ -1,0 +1,89 @@
+<!-- this tells the browser the page is HTML5 -->
+<!DOCTYPE html>
+<!-- the whole page, in English -->
+<html lang="en">
+<!-- info about the page, you don't see this part -->
+<head>
+<!-- so the letters show up right -->
+<meta charset="utf-8">
+<!-- the name on the browser tab -->
+<title>Habitat - The Mango and Bigtoe Page</title>
+<!-- the fonts I use, from Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<!-- connects my style sheet -->
+<link rel="stylesheet" href="style.css">
+<!-- how the page describes itself when its link is pasted somewhere -->
+<meta property="og:title" content="Habitat - The Mango and Bigtoe Page">
+<meta property="og:description" content="Mango and Bigtoe, my son's conures.">
+</head>
+<!-- everything you see on the page goes in here -->
+<body>
+
+<!-- the whole page sits in this one big box, centered on the screen -->
+<div class="page">
+
+<!-- a little star ornament in the top left corner of the frame -->
+<span class="corner corner-left">✦</span>
+<!-- a little star ornament in the top right corner of the frame -->
+<span class="corner corner-right">✦</span>
+
+<!-- the main title of the page -->
+<h1>Habitat</h1>
+
+<!-- links back home and around this page -->
+<p>
+Back to the <!-- a relative link to the Home page --><a href="index.html">Home page</a>.
+See how they act on the <!-- a relative link to the Behavior page --><a href="behavior.html">Behavior page</a>.
+Read <!-- a relative link to the About page --><a href="about.html">About this site</a>.
+Jump down to <!-- a link that jumps to the habitat at home heading on this page --><a href="#home-habitat">their habitat at home</a>.
+Questions? <!-- a mailto link that opens an email to me --><a href="mailto:sssiobhan@gmail.com">Email me</a>.
+</p>
+
+<!-- the wild habitat section heading -->
+<h2>Where They Come From</h2>
+
+<!-- where these parakeets live in the wild, styled with the intro class -->
+<p class="intro">In the wild, green-cheeked parakeets live in the <!-- an absolute link out to the Wikipedia Gran Chaco article --><a href="https://en.wikipedia.org/wiki/Gran_Chaco">Gran Chaco</a>, a huge dry lowland plain in South America. It covers parts of Bolivia, Paraguay, Argentina, and Brazil, and it is the second largest forest in South America. It is hot country, with dry broadleaf forests, thorn scrub, and savannas. Parakeets live there in flocks in the trees, along with hundreds of other kinds of birds.</p>
+
+<!-- the home habitat section heading, with an id so links can jump to it -->
+<h2 id="home-habitat">Their Habitat at Home</h2>
+
+<!-- my description of the birds' habitat at home -->
+<p>Mango and Bigtoe do not live in the Gran Chaco, though. Their habitat is at home. The cage in the pictures is their little cage, and they sleep in there at night up in the corner. There is also a bunch of other weird stuff for them to play on. The box is where they are supposed to poop when they are not using the potty. The hanging baskets used to be a fruit hanger that I made with macrame, but now it is part of their play area.</p>
+
+<!-- the video and its caption -->
+<figure>
+  <!-- the birds climbing around at home, with play controls -->
+  <video controls width="600" src="assets/birds-playing.mp4"></video>
+  <!-- the caption for the video -->
+  <figcaption>Mango and Bigtoe climbing around and showing off.</figcaption>
+</figure>
+
+<!-- groups the cage photo with its caption -->
+<figure>
+  <!-- a photo of the birds' cage -->
+  <img src="assets/habitat-cage.jpg" alt="Mango and Bigtoe's cage">
+  <!-- the caption for the cage photo -->
+  <figcaption>Their little cage. They sleep up in the corner at night.</figcaption>
+</figure>
+
+<!-- groups the play stand photo with its caption -->
+<figure>
+  <!-- a photo of the cage and the play stand -->
+  <img src="assets/habitat-corner.jpg" alt="The cage and the play stand next to it">
+  <!-- the caption for the play stand photo -->
+  <figcaption>The cage and their play stand, with more stuff to climb on.</figcaption>
+</figure>
+
+<!-- groups the baskets photo with its caption -->
+<figure>
+  <!-- a photo of the hanging macrame baskets -->
+  <img src="assets/habitat-baskets.jpg" alt="Hanging macrame baskets in the play area">
+  <!-- the caption for the baskets photo -->
+  <figcaption>This is a beautiful hanging fruit basket I made with macrame and now it is a place for them to play and poop so we cannot put the fruit away anymore.</figcaption>
+</figure>
+
+</div>
+
+</body>
+</html>

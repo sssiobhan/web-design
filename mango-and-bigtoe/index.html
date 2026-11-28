@@ -1,0 +1,135 @@
+<!-- this tells the browser the page is HTML5 -->
+<!DOCTYPE html>
+<!-- the whole page, in English -->
+<html lang="en">
+<!-- info about the page, you don't see this part -->
+<head>
+<!-- so the letters show up right -->
+<meta charset="utf-8">
+<!-- the name on the browser tab -->
+<title>The Mango and Bigtoe Page</title>
+<!-- the fonts I use, from Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<!-- connects my style sheet -->
+<link rel="stylesheet" href="style.css">
+<!-- how the page describes itself when its link is pasted somewhere -->
+<meta property="og:title" content="The Mango and Bigtoe Page">
+<meta property="og:description" content="Mango and Bigtoe, my son's conures.">
+</head>
+<!-- everything you see on the page goes in here -->
+<body>
+
+<!-- the whole page sits in this one big box, centered on the screen -->
+<div class="page">
+
+<!-- a little star ornament in the top left corner of the frame -->
+<span class="corner corner-left">✦</span>
+<!-- a little star ornament in the top right corner of the frame -->
+<span class="corner corner-right">✦</span>
+
+<!-- the main title of the page -->
+<h1>Funny Little Parrot Pets</h1>
+
+<!-- a fancy little divider under the title -->
+<p class="divider">✦ ✦ ✦</p>
+
+<!-- a navigation bar with links to the pages of my site -->
+<nav class="topnav">
+<!-- the home page of this site --><a href="index.html">Home</a>
+<!-- the habitat page of this site --><a href="habitat.html">Habitat</a>
+<!-- the behavior page of this site --><a href="behavior.html">Behavior</a>
+<!-- the about page of this site --><a href="about.html">About</a>
+</nav>
+
+<!-- the two photos sit side by side in this row -->
+<div class="photo-row">
+
+<!-- groups the main photo with its caption -->
+<figure class="photo-main">
+  <!-- my photo of the two conures -->
+  <img src="assets/conure-pair.jpg" alt="Two conures">
+  <!-- the caption under the main photo -->
+  <figcaption>Look at these adorable little stinkers picking up things with their hands like monkeys.</figcaption>
+</figure>
+
+<!-- groups the portrait photo with its caption -->
+<figure class="photo-portrait">
+  <!-- a close-up portrait of Mango, a PNG file, a little bit see-through -->
+  <img src="assets/conure-portrait.png" alt="Mango the conure, close up">
+  <!-- the caption for the portrait -->
+  <figcaption>Mango, up close.</figcaption>
+</figure>
+
+</div>
+
+<!-- a line of text about the birds, in its own box -->
+<p class="intro">Photo credit: My original photograph of Mango and Bigtoe.</p>
+
+<!-- the list of things the birds say, in a soft rose box -->
+<div class="say-box">
+<p>Things Mango and Bigtoe say:</p>
+<!-- a bulleted list -->
+<ul>
+  <li>Pretty Bird</li>
+  <li>Baby</li>
+  <li>Fuck you</li>
+</ul>
+</div>
+
+<!-- leads into the Wikipedia material -->
+<p>Wikipedia does not mention this, as we see from the following:</p>
+
+<!-- the Vocalization section heading, with an id so links can jump to it -->
+<h2 id="vocalization">Vocalization</h2>
+
+<!-- what Wikipedia says about how these parakeets sound -->
+<p>The green-cheeked parakeet's flight calls "comprise rather high-pitched notes with a grating quality and usually given in fast series, e.g. "krree krree krree", but also single "kuree" notes." From a perch it "utters high-pitched, more melodious notes, such as a bisyllabic "rrekeet" or "keew"." However, perched birds are often silent. Flocks in flight "call frequently and simultaneously, producing a noisy, harsh and piercing chattering." Source: Wikipedia, <!-- an absolute link out to the Wikipedia article --><a href="https://en.wikipedia.org/wiki/Green-cheeked_parakeet">Green-cheeked parakeet</a></p>
+
+<!-- groups the audio player with its caption -->
+<figure class="audio-box">
+  <!-- musical notes, so the box reads as the sound box at a glance -->
+  <p class="sound-notes">♪ ♪ ♪</p>
+  <!-- a recording of the birds, with play controls -->
+  <audio controls src="assets/conure-sounds.mp3"></audio>
+  <!-- the caption for the audio -->
+  <figcaption>Mango and Bigtoe making noise.</figcaption>
+</figure>
+
+<!-- what Wikipedia says about conures in general -->
+<p><!-- an absolute link out to the Wikipedia conure article --><a href="https://en.wikipedia.org/wiki/Conure">Conures</a> are a diverse, loosely defined group of small to medium-sized parrots. They belong to several genera within a long-tailed group of the New World parrot subfamily Arinae. Most conures belong to the tribe Arini, though <!-- an absolute link out to the Wikipedia Myiopsitta article --><a href="https://en.wikipedia.org/wiki/Myiopsitta">Myiopsitta</a> is an exception. The term "conure" is used primarily in bird keeping, though it has appeared in some scientific journals.[1] The American Ornithologists' Union uses the generic term parakeet for all species elsewhere called conure, though Joseph Forshaw, a prominent Australian ornithologist, uses conure.[2]</p>
+
+<!-- the clown behavior section heading, with an id so links can jump to it -->
+<h2 id="clowns">They Are Little Clowns</h2>
+
+<!-- what Wikipedia says about conure behavior -->
+<p>Conures are either large parakeets or small parrots found in the Western Hemisphere. They are analogous in size and way of life to Afro-Eurasia's rose-ringed parakeets or the Australian parakeets. All living conure species live in Central and South America. The extinct Conuropsis carolinensis, or Carolina parakeet was an exception. Conures are often called the clowns of the parrot world due to their constant attention seeking behavior including hanging upside-down and swaying back and forth or "dancing".</p>
+
+<!-- the pests section heading -->
+<h2>Some Places Notice They Are Pests</h2>
+
+<!-- what Wikipedia says about conures as pests -->
+<p>Despite being large for parakeets, conures are lightly built with long tails and small (but strong) beaks. Conure beaks always have a small cere and are usually horn-colored (gray) or black. Most conure species live in flocks of 20 or more birds. Conures often eat grain, and so are treated as agricultural pests in some places.</p>
+
+<!-- the naming section heading -->
+<h2>What is This Bird Called Anyway?</h2>
+
+<!-- what Wikipedia says about the name conure -->
+<p>Conures are as diverse a group as African parrots, so trying to characterize them all is difficult and inaccurate. The category conure is loosely defined because they do not currently constitute a natural, scientific grouping. The term conure is now used mostly in aviculture. Scientists tend to refer to these birds as "parrots" or "parakeets". The sun conure is one of the few species that is regularly called a conure even in scientific texts.</p>
+
+<!-- the references, in a short box that scrolls, with an id so links can jump to it -->
+<h2 id="references">References</h2>
+<div class="refs">
+<ul>
+  <li>Buhrman-Deever, Susannah C.; Hobson, Elizabeth A.; Hobson, Aaron D. (2008). "Individual recognition and selective response to contact calls in foraging brown-throated conures, Aratinga pertinax". Animal Behaviour. 76 (5): 1715–1725. doi:10.1016/j.anbehav.2008.08.007.</li>
+  <li>Forshaw, Joseph M.; Cooper, William T. (1978). Parrots of the World (2nd ed.). Melbourne Australia: Landsdowne Editions. ISBN 978-0-7018-0690-3.</li>
+  <li>Wikipedia, "Green-cheeked parakeet" and "Conure," licensed under CC BY-SA.</li>
+</ul>
+</div>
+
+<!-- where the pictures came from -->
+<p class="credits">Credits: The bird photographs on this page are my own photographs of Mango and Bigtoe. Fonts: Great Vibes, Playfair Display, and Quicksand, from Google Fonts.</p>
+
+</div>
+
+</body>
+</html>
