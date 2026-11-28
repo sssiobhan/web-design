@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eccentric Star Quilt Block</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Eccentric Star quilt block, pure CSS, no images. -->
+<!-- 3x3 grid: rust center square, 8 half-square triangles around it. -->
+<!-- Every triangle leans the same way (clockwise), so the star looks -->
+<!-- like it is spinning. That lean is the whole block. -->
+<!-- Colors are in style.css :root. -->
+<div class="block">
+  <!-- center square -->
+  <div class="center"></div>
+  <!-- top row: star triangles -->
+  <div class="tri r1c1"></div>
+  <div class="tri r1c2"></div>
+  <div class="tri r1c3"></div>
+  <!-- middle row: star triangles (center is the square above) -->
+  <div class="tri r2c1"></div>
+  <div class="tri r2c3"></div>
+  <!-- bottom row: star triangles -->
+  <div class="tri r3c1"></div>
+  <div class="tri r3c2"></div>
+  <div class="tri r3c3"></div>
+</div>
+</body>
+</html>
