@@ -1,0 +1,328 @@
+/* Generic responsive starter site.
+   Change the whole look from the :root block below — colors and fonts
+   live in one place, so you only ever edit them once. No frameworks,
+   no JavaScript needed. Works on the school server and GitHub Pages. */
+
+:root {
+  --cream: #fffdf4;
+  --sage: #2f6b3a;
+  --sage-dark: #245430;
+  --brick: #9e3b32;
+  --ink: #2b2b2b;
+  --muted: #5c5c5c;
+  --line: #e3ddc8;
+  --white: #ffffff;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-fancy: "Great Vibes", cursive;
+  --font-body: "Quicksand", "Segoe UI", sans-serif;
+  --content-width: 1100px;
+  --space: 1.5rem;
+}
+
+/* Base: mobile first, single column */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  color: var(--sage-dark);
+}
+
+h1 {
+  font-size: 2.2rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--sage);
+}
+
+a:hover {
+  color: var(--brick);
+}
+
+:focus-visible {
+  outline: 3px solid var(--brick);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding-left: var(--space);
+  padding-right: var(--space);
+}
+
+.narrow {
+  max-width: 720px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--sage-dark);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* Header and navigation: stacked on phones, side by side from 600px up */
+.site-header {
+  background: var(--sage-dark);
+  color: var(--white);
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.site-title {
+  margin: 0;
+  font-family: var(--font-fancy);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-list a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.25rem 0;
+  display: inline-block;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+  color: var(--white);
+}
+
+/* Hero */
+.hero {
+  background: var(--sage);
+  color: var(--white);
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.hero h1 {
+  color: var(--white);
+  margin-top: 0;
+}
+
+.hero-text {
+  font-size: 1.2rem;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.button {
+  display: inline-block;
+  background: var(--brick);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.button:hover {
+  background: var(--sage-dark);
+  color: var(--white);
+}
+
+/* Sections */
+.section {
+  padding: 2.5rem 0;
+}
+
+.section-tinted {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Cards and gallery: one column on phones, filling grid on wider screens */
+.card-grid,
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space);
+  margin-top: var(--space);
+}
+
+.card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: var(--space);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.gallery-grid img {
+  width: 100%;
+}
+
+.gallery-grid figcaption {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--muted);
+  padding: 0.75rem 1rem;
+}
+
+/* Footer and credits */
+.site-footer {
+  background: var(--sage-dark);
+  color: var(--white);
+  padding: 2rem 0;
+}
+
+.site-footer h2 {
+  color: var(--white);
+}
+
+.site-footer a {
+  color: var(--white);
+}
+
+.copyright {
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* Breakpoint 1: 600px — nav goes horizontal, type grows */
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .card-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    padding: 4rem 0;
+  }
+}
+
+/* Breakpoint 2: 900px — three columns, roomier sections */
+@media (min-width: 900px) {
+  .card-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .section {
+    padding: 3.5rem 0;
+  }
+}
+
+/* Breakpoint 3: 1200px — wider text, bigger hero */
+@media (min-width: 1200px) {
+  :root {
+    --content-width: 1200px;
+  }
+
+  h1 {
+    font-size: 3.2rem;
+  }
+
+  .hero {
+    padding: 5rem 0;
+  }
+}
+
+/* Print: clean black on white, no nav or buttons */
+@media print {
+  .site-header nav,
+  .button,
+  .skip-link {
+    display: none;
+  }
+
+  body {
+    background: var(--white);
+    color: #000;
+  }
+
+  .hero {
+    background: var(--white);
+    color: #000;
+  }
+
+  .hero h1 {
+    color: #000;
+  }
+}
