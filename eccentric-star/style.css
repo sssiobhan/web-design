@@ -1,0 +1,72 @@
+/* Eccentric Star quilt block — pure CSS, no images. */
+/* 3x3 grid. The center is one square; the 8 cells around it are each */
+/* a half-square triangle (star + background). Every triangle leans the */
+/* same way, so the star spins. Change the colors here. */
+:root {
+  --star: #33475e;       /* star triangles (dark slate blue) */
+  --center: #a85a2a;     /* center square (rust) */
+  --background: #f2ead8; /* background halves (cream) */
+  --page: #fffdf4;       /* page background */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--page);
+}
+
+/* The block is one square. Resize it by changing this one line. */
+/* Its background is the cream that shows through the light half */
+/* of every half-square triangle. */
+.block {
+  position: relative;
+  width: min(92vw, 92vh, 640px);
+  aspect-ratio: 1;
+  background: var(--background);
+}
+
+/* Every piece sits on the 3x3 grid. Each cell is 33.333% wide. */
+.center, .tri { position: absolute; }
+
+/* Center square. */
+.center {
+  left: 33.333%;
+  top: 33.333%;
+  width: 33.333%;
+  height: 33.333%;
+  background: var(--center);
+}
+
+/* Star triangles: one per cell, each covering exactly half its cell. */
+/* The clip-path picks which half of the cell is star and which half */
+/* lets the cream background show through. The halves are chosen so */
+/* every triangle leans clockwise — that lean is the Eccentric Star. */
+.tri {
+  width: 33.333%;
+  height: 33.333%;
+  background: var(--star);
+}
+
+/* Top row. */
+.tri.r1c1 { left: 0; top: 0; clip-path: polygon(0% 0%, 100% 0%, 100% 100%); }        /* upper-right half */
+.tri.r1c2 { left: 33.333%; top: 0; clip-path: polygon(0% 0%, 0% 100%, 100% 100%); }  /* lower-left half */
+.tri.r1c3 { left: 66.667%; top: 0; clip-path: polygon(100% 0%, 100% 100%, 0% 100%); } /* lower-right half */
+
+/* Middle row. */
+.tri.r2c1 { left: 0; top: 33.333%; clip-path: polygon(100% 0%, 100% 100%, 0% 100%); } /* lower-right half */
+.tri.r2c3 { left: 66.667%; top: 33.333%; clip-path: polygon(0% 0%, 100% 0%, 0% 100%); } /* upper-left half */
+
+/* Bottom row. */
+.tri.r3c1 { left: 0; top: 66.667%; clip-path: polygon(0% 0%, 100% 0%, 0% 100%); }       /* upper-left half */
+.tri.r3c2 { left: 33.333%; top: 66.667%; clip-path: polygon(0% 0%, 100% 0%, 100% 100%); } /* upper-right half */
+.tri.r3c3 { left: 66.667%; top: 66.667%; clip-path: polygon(0% 0%, 0% 100%, 100% 100%); } /* lower-left half */
+
+/* Hover the block and the blue and cream swap. The rust center stays. */
+.block:hover {
+  --star: #f2ead8;
+  --background: #33475e;
+}
