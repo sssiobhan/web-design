@@ -1,0 +1,90 @@
+/* Indian Star quilt block — pure CSS, no images. */
+/* 3x3 grid. Change the colors here and the whole block follows. */
+:root {
+  --red: #a83232;      /* corner squares + two Four-Patch squares */
+  --cream: #f2ead8;    /* goose triangles + two Four-Patch squares */
+  --sage: #7a8a6d;     /* sky triangles flanking each goose */
+  --page: #fffdf4;     /* page background */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--page);
+}
+
+/* The block is one square. Resize it by changing this one line. */
+.block {
+  position: relative;
+  width: min(92vw, 92vh, 640px);
+  aspect-ratio: 1;
+  background: var(--cream);
+}
+
+/* Every piece sits on the 3x3 grid. Each cell is 33.333% wide. */
+.corner, .goose, .sky, .patch { position: absolute; }
+
+/* Corners: solid red squares, one in each corner of the block. */
+.corner {
+  width: 33.333%;
+  height: 33.333%;
+  background: var(--red);
+}
+.corner.tl { left: 0; top: 0; }
+.corner.tr { left: 66.667%; top: 0; }
+.corner.bl { left: 0; top: 66.667%; }
+.corner.br { left: 66.667%; top: 66.667%; }
+
+/* Flying Geese: one big cream triangle (the goose) with its point */
+/* on the outer edge midpoint and its base on the inner edge, plus */
+/* two sage triangles (the sky) filling the corners of the cell. */
+/* Goose + two sky triangles exactly tile the cell. */
+.goose, .sky {
+  width: 33.333%;
+  height: 33.333%;
+}
+.goose { background: var(--cream); }
+.sky { background: var(--sage); }
+
+/* Top cell: goose points up. */
+.goose.top { left: 33.333%; top: 0; clip-path: polygon(50% 0%, 0% 100%, 100% 100%); }
+.sky.top-left { left: 33.333%; top: 0; clip-path: polygon(0% 0%, 50% 0%, 0% 100%); }
+.sky.top-right { left: 33.333%; top: 0; clip-path: polygon(50% 0%, 100% 0%, 100% 100%); }
+
+/* Right cell: goose points right. */
+.goose.right { left: 66.667%; top: 33.333%; clip-path: polygon(100% 50%, 0% 0%, 0% 100%); }
+.sky.right-top { left: 66.667%; top: 33.333%; clip-path: polygon(100% 0%, 100% 50%, 0% 0%); }
+.sky.right-bottom { left: 66.667%; top: 33.333%; clip-path: polygon(100% 50%, 100% 100%, 0% 100%); }
+
+/* Bottom cell: goose points down. */
+.goose.bottom { left: 33.333%; top: 66.667%; clip-path: polygon(50% 100%, 0% 0%, 100% 0%); }
+.sky.bottom-left { left: 33.333%; top: 66.667%; clip-path: polygon(0% 100%, 50% 100%, 0% 0%); }
+.sky.bottom-right { left: 33.333%; top: 66.667%; clip-path: polygon(50% 100%, 100% 100%, 100% 0%); }
+
+/* Left cell: goose points left. */
+.goose.left { left: 0; top: 33.333%; clip-path: polygon(0% 50%, 100% 0%, 100% 100%); }
+.sky.left-top { left: 0; top: 33.333%; clip-path: polygon(0% 0%, 0% 50%, 100% 0%); }
+.sky.left-bottom { left: 0; top: 33.333%; clip-path: polygon(0% 50%, 0% 100%, 100% 100%); }
+
+/* Center Four-Patch: four small squares, red and cream checkerboard. */
+/* Red on the main diagonal, cream on the other diagonal. */
+.patch {
+  width: 16.667%;
+  height: 16.667%;
+}
+.patch.red { background: var(--red); }
+.patch.cream { background: var(--cream); }
+.patch.tl { left: 33.333%; top: 33.333%; }
+.patch.tr { left: 50%; top: 33.333%; }
+.patch.bl { left: 33.333%; top: 50%; }
+.patch.br { left: 50%; top: 50%; }
+
+/* Hover the block and the red and cream swap. */
+.block:hover {
+  --red: #f2ead8;
+  --cream: #a83232;
+}
