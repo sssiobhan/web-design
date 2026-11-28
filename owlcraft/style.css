@@ -1,0 +1,292 @@
+/* CSS reset: every element starts with no margin and no padding,
+   and widths include the border and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* the whole page: my sketchbook photo is the background,
+   filling the whole screen and staying put while you scroll,
+   with a deep navy color behind it */
+body {
+  background-color: #2b2a55;
+  background-image: url("assets/sketchbook-bg.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  color: #484a4a;
+}
+
+/* the one big box the whole page sits in, centered with margin auto
+   and wide enough to fill the screen, with a deep navy frame
+   around it. It is relative, so the corner stars can sit on it */
+.page {
+  position: relative;
+  width: 94%;
+  max-width: 1150px;
+  margin: 28px auto;
+  padding: 34px;
+  background-color: #fffdf4;
+  border: 12px double #33306e;
+  border-radius: 18px;
+  box-shadow: 0 0 34px rgba(43, 42, 94, 0.55);
+}
+
+/* the little star ornaments in the top corners of the page frame,
+   sitting on top of the frame, in gold */
+.corner {
+  position: absolute;
+  top: 14px;
+  z-index: 2;
+  color: #c9a227;
+  font-size: 22px;
+}
+
+/* the left corner star */
+.corner-left {
+  left: 18px;
+}
+
+/* the right corner star */
+.corner-right {
+  right: 18px;
+}
+
+/* the OwlCraft sign, framed like a picture, centered above the title */
+.logo {
+  width: 340px;
+  margin: 0 auto 6px auto;
+  border: 3px solid #33306e;
+  border-radius: 14px;
+}
+
+/* the main title, in a fancy script font */
+h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: 58px;
+  color: #9e3b32;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+/* the little divider under the title, in gold */
+.divider {
+  text-align: center;
+  color: #c9a227;
+  font-size: 20px;
+  letter-spacing: 12px;
+  margin-bottom: 8px;
+}
+
+/* the tagline under the title, in its own soft lavender box */
+.tagline {
+  background-color: #f1edfb;
+  border: 3px double #33306e;
+  border-radius: 10px;
+  padding: 10px 14px;
+  text-align: center;
+}
+
+/* the section headings sit in soft lavender pills with navy frames */
+h2 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #2b2a5e;
+  background-color: #f1edfb;
+  border: 2px solid #33306e;
+  border-radius: 999px;
+  padding: 8px 14px;
+  margin: 24px 0 12px 0;
+  text-align: center;
+}
+
+/* the smaller headings, in brick red */
+h3 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #9e3b32;
+  margin: 18px 0 8px 0;
+  text-align: center;
+}
+
+/* normal paragraphs get some breathing room */
+p {
+  margin: 10px 0;
+  line-height: 1.55;
+}
+
+/* links anywhere on the page wear the page colors, not plain
+   browser blue: maroon words with a soft rust underline */
+a {
+  color: #9e3b32;
+  text-decoration: none;
+  border-bottom: 1px solid #c46a4a;
+}
+
+/* a link lights up softly when the mouse is over it */
+a:hover {
+  color: #2b2a5e;
+  background-color: #f1edfb;
+}
+
+/* the navigation bar at the top, its buttons centered
+   and sized to their words, wrapping neatly on a small screen */
+.topnav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 4px 0;
+}
+
+/* each navigation link is a neat pill-shaped button */
+.topnav a {
+  display: inline-block;
+  flex: 0 1 auto;
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #2b2a5e;
+  background-color: #f1edfb;
+  border: 2px solid #33306e;
+  border-radius: 999px;
+  padding: 6px 18px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* a navigation button turns navy when the mouse is over it */
+.topnav a:hover {
+  background-color: #33306e;
+  color: #fffdf4;
+}
+
+/* the columns of the main part of the page.
+   On a phone there is one column, so everything stacks up */
+.columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 10px;
+}
+
+/* each column takes the space the grid gives it */
+.col {
+  min-width: 0;
+}
+
+/* paragraphs inside the columns line up on the left, so the
+   narrow columns read like normal text */
+.col p {
+  text-align: left;
+}
+
+/* the list of things Samar makes, lined up on the left */
+.makes-list {
+  text-align: left;
+  padding-left: 22px;
+  line-height: 1.55;
+}
+
+.makes-list li {
+  margin: 8px 0;
+}
+
+/* pictures are block elements, not inline, and never stick out
+   past the box they sit in */
+img {
+  display: block;
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* figures wear a navy frame on white, like a picture on a wall */
+figure {
+  border: 3px solid #33306e;
+  border-radius: 14px;
+  background-color: #ffffff;
+  padding: 12px;
+  margin: 18px 0;
+  text-align: center;
+}
+
+/* captions sit under the pictures, centered, in the italic of the
+   same font so they feel like captions */
+figcaption {
+  margin-top: 10px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  text-align: center;
+}
+
+/* the little New! badge on a new piece, a brick red pill */
+.badge {
+  display: inline-block;
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 13px;
+  color: #fffdf4;
+  background-color: #9e3b32;
+  border-radius: 999px;
+  padding: 2px 10px;
+  margin-left: 4px;
+}
+
+/* the gallery sits full width under the three columns,
+   kept narrow enough that the tall collage stays graceful */
+.gallery {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* the credits line at the bottom, in the italic of the same font */
+.credits {
+  margin-top: 22px;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+
+/* tablet: two columns, and the maker column stretches
+   across both so it does not sit alone on a second row */
+@media (min-width: 768px) {
+  .columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  aside.col {
+    grid-column: span 2;
+  }
+}
+
+/* desktop: three columns, side by side, each in its own place */
+@media (min-width: 992px) {
+  .columns {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  aside.col {
+    grid-column: span 1;
+  }
+}
+
+/* big desktop: still three columns, but the page gets wider
+   and the columns get more room to breathe */
+@media (min-width: 1200px) {
+  .page {
+    max-width: 1250px;
+  }
+
+  .columns {
+    gap: 32px;
+  }
+}

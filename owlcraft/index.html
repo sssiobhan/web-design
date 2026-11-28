@@ -1,0 +1,126 @@
+<!-- this tells the browser the page is HTML5 -->
+<!DOCTYPE html>
+<!-- the whole page, in English -->
+<html lang="en">
+<!-- info about the page, you don't see this part -->
+<head>
+<!-- so the letters show up right -->
+<meta charset="utf-8">
+<!-- so the page fits a phone screen and can zoom -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- the name on the browser tab -->
+<title>OwlCraft — A Little Crochet Shop</title>
+<!-- a short description of the page -->
+<meta name="description" content="OwlCraft, a little crochet shop online, made by my daughter Samar. Handmade owls and crochet things.">
+<!-- the fonts I use, from Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<!-- connects my style sheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- everything you see on the page goes in here -->
+<body>
+
+<!-- the whole page sits in this one big box, centered on the screen -->
+<div class="page">
+
+<!-- a little star ornament in the top left corner of the frame -->
+<span class="corner corner-left">✦</span>
+<!-- a little star ornament in the top right corner of the frame -->
+<span class="corner corner-right">✦</span>
+
+<!-- the header: the logo, the name of the shop, and what it is -->
+<header id="home">
+<!-- the OwlCraft sign, our real logo -->
+<img class="logo" src="assets/owlcraft-sign.jpg" alt="OwlCraft sign: the words OwlCraft with a squirrel, a bunny, a pumpkin and a mouse" width="330" height="124">
+<!-- the main title of the page -->
+<h1>OwlCraft</h1>
+<!-- a fancy little divider under the title -->
+<p class="divider">✦ ✦ ✦</p>
+<!-- one line saying what the shop is -->
+<p class="tagline">A little crochet shop online, made by my daughter Samar.</p>
+</header>
+
+<!-- a navigation bar with links to the six pages of the site -->
+<nav class="topnav">
+<!-- the home page --><a href="#home">Home</a>
+<!-- the shop page --><a href="#shop">Shop</a>
+<!-- the about the maker page --><a href="#about">About the Maker</a>
+<!-- the custom orders page --><a href="#custom">Custom Orders</a>
+<!-- the gallery page --><a href="#gallery">Gallery</a>
+<!-- the contact page --><a href="#contact">Contact</a>
+</nav>
+
+<!-- the main part of the page, in three columns -->
+<main class="columns">
+
+<!-- the first column: welcome, and how the shop works -->
+<section class="col">
+<!-- welcome -->
+<h2>Welcome to OwlCraft</h2>
+<!-- what the shop is, in my own words -->
+<p>Every owl starts as a ball of yarn and a very patient girl. Samar crochets owls and other little things by hand, one stitch at a time, and this is her shop. Come in, look around, and say hello to Hoot.</p>
+<!-- how the shop works -->
+<p>This is a front-end shop, so there is no real checkout or payments here. You can see the things for sale, read about Samar, and ask for a custom one through the order form. We get back to you, and the piece is made just for you.</p>
+<!-- how a custom order works -->
+<h3 id="custom">How a Custom Order Works</h3>
+<!-- the steps, short and plain -->
+<p>Pick a color, pick a size, and tell us what you want. Samar makes it by hand, and we write back when it is ready to go to its new home.</p>
+</section>
+
+<!-- the second column: the things for sale -->
+<article class="col" id="shop">
+<!-- what is new in the shop -->
+<h2>Fresh off the Hook</h2>
+<!-- groups the pumpkin picture with its caption -->
+<figure>
+<!-- the crocheted pumpkin -->
+<img src="assets/pumpkin.jpg" alt="A big orange crocheted pumpkin with a green stem, sitting on a couch with smaller pumpkins" width="340" height="330">
+<!-- the caption under the pumpkin -->
+<figcaption><strong>Pumpkin — $24.</strong> Handmade, orange and green, with a curly stem. <span class="badge">New!</span></figcaption>
+</figure>
+</article>
+
+<!-- the third column: who makes all of this -->
+<aside class="col" id="about">
+<!-- who Samar is -->
+<h2>About the Maker</h2>
+<!-- about Samar, in my own words -->
+<p>Samar is eleven, and she learned to crochet because she wanted to make things with her own hands. Owls are her favorite — she says they look wise, even when they are made of yarn.</p>
+<!-- what she likes to make -->
+<h3>What She Makes</h3>
+<!-- the list of things she makes -->
+<ul class="makes-list">
+<li>Owls, big and small</li>
+<li>Blankets and stars</li>
+<li>Wreaths and pumpkins</li>
+<li>Cakes you cannot eat</li>
+<li>Custom orders, just for you</li>
+</ul>
+</aside>
+
+</main>
+
+<!-- the gallery: Samar's real work, full width under the columns -->
+<section class="gallery" id="gallery">
+<!-- what the gallery is -->
+<h2>Gallery</h2>
+<!-- groups the collage with its caption -->
+<figure>
+<!-- a collage of my own photos of Samar's crochet work -->
+<img src="assets/collage.jpg" alt="Collage of Samar's crochet work: yarn, a star blanket, wreaths, pumpkins, and a crocheted cake" width="1000" height="1990">
+<!-- the caption under the collage -->
+<figcaption><strong>Samar's Work.</strong> Her yarn, a star blanket, wreaths, pumpkins, and a cake. More pieces are coming to the shop soon.</figcaption>
+</figure>
+</section>
+
+<!-- the footer: how to reach us, and where the pictures came from -->
+<footer id="contact">
+<p class="credits">Questions or a custom order? The Custom Orders page has the form, and we write back.</p>
+<p class="credits">The page background is a photo of my sketchbook, and the logo is our own OwlCraft sign. The collage and the pumpkin are photos of Samar's real crochet work, by Siobhan Fogarty. The page code was written with lizard man, an AI assistant, for CS50A Assignment 11. Fonts: Great Vibes, Playfair Display, and Quicksand, from Google Fonts.</p>
+<p class="credits">OwlCraft home page — the first page of the final project, by Siobhan Fogarty.</p>
+</footer>
+
+</div>
+
+</body>
+</html>
