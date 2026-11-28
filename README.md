@@ -9,20 +9,20 @@ line, colors in one place, comments where the shape is tricky.
 
 Pure CSS shapes, no images. Each block is one page, just the shape,
 with the code fully commented and all the colors in one `:root` block,
-so the shapes can be reused.
+so the shapes can be reused. They live in the `quilt/` folder.
 
-- **triangle-star/** — Eight-Point Star (teal / olive / dark). Live at
+- **quilt/triangle-star/** — Eight-Point Star (teal / olive / dark). Live at
   https://sssiobhan.github.io/triangle-star-quilt/
   - `pattern.html` — printable cutting pattern, 5-inch finished block,
     1/4-inch seam included, dotted seam lines run all the way to the
     cut edge.
-- **indian-star/** — Indian Star (red / cream / sage). Live at
+- **quilt/indian-star/** — Indian Star (red / cream / sage). Live at
   https://sssiobhan.github.io/indian-star-quilt/
   - `pattern.html` — printable cutting pattern, same format.
-- **eccentric-star/** — Eccentric Star (slate / rust / cream). Live at
+- **quilt/eccentric-star/** — Eccentric Star (slate / rust / cream). Live at
   https://sssiobhan.github.io/eccentric-star-quilt/
   - `pattern.html` — printable cutting pattern, same format.
-- **three-star-quilt/** — all three blocks sewn into one quilt: 30
+- **quilt/three-star-quilt/** — all three blocks sewn into one quilt: 30
   blocks, 6 by 5, 10 of each kind mixed randomly in coordinating
   colors, blocks touching, dark binding, responsive. Live at
   https://sssiobhan.github.io/three-star-quilt/
