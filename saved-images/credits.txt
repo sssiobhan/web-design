@@ -1,0 +1,19 @@
+# Photo credits — saved images
+# Every image in this folder is Siobhan's own photograph.
+# Rule: whenever a website uses one of these images, its credit line goes with it —
+# under the photo as a caption, or in the site's Credits section. Never use one without its credit.
+
+conure-pair.jpg — Photo credit: My original photograph of Mango and Bigtoe.
+conure-portrait.png — Photo credit: My original photograph of Mango and Bigtoe.
+conures-eating.jpg — Photo credit: My original photograph of Mango and Bigtoe.
+habitat-cage.jpg — Photo credit: My original photograph of Mango and Bigtoe.
+habitat-corner.jpg — Photo credit: My original photograph of Mango and Bigtoe.
+habitat-baskets.jpg — Photo credit: My original photograph of Mango and Bigtoe.
+bigtoe-bath.jpg — Photo credit: My original photograph of Mango and Bigtoe.
+bg-wash.jpg — Photo credit: My original photograph of Mango and Bigtoe. (background wash from the bird site)
+sketchbook-background.webp — Photo credit: Photo of my sketchbook, by Siobhan Fogarty.
+owlcraft-collage.jpg — Photo credit: Collage of Samar's real crochet work, by Siobhan Fogarty.
+tabby-cat-cuddle.jpg — Photo credit: My own photograph.
+
+# If an image ever comes from somewhere else (not your own photo), add its line here
+# with the photographer's name and where it came from, and use that line instead.
