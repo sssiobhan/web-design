@@ -508,11 +508,16 @@ figure {
 
 /* ============================================================
    Breakpoint 3: wide screens, 1200px and up
-   Wider content, bigger moon, taller hero.
+   Wider content, bigger moon, taller hero,
+   three product columns.
    ============================================================ */
 @media (min-width: 1200px) {
   .wrap {
     max-width: 1200px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr 1fr 1fr;
   }
 
   .hero {
