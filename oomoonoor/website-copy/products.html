@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- this makes the page fit right on phones and tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Price List — oomoonoor Handmade Crochet Shop</title>
+  <!-- short description for search engines and link previews -->
+  <meta name="description" content="oomoonoor price list — handmade crochet plushies and accessories, all in one table. Crochet pop tarts, keychains, strawberry, mushroom, boba tea and avocado plushies.">
+  <!-- fancy serif for the shop name and headings, Georgia is the backup -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <!-- all of the styling for this page lives in this one file -->
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+  <!-- top bar with the shop name and the main links, same as my home page -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <!-- little mushroom next to the shop name -->
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 6 C10 6 4 13 4 19 C4 21 6 22 8 22 L32 22 C34 22 36 21 36 19 C36 13 30 6 20 6 Z" fill="#c98a8a"></path>
+          <circle cx="13" cy="14" r="2.5" fill="#f7f1e3"></circle>
+          <circle cx="26" cy="12" r="2" fill="#f7f1e3"></circle>
+          <circle cx="21" cy="17" r="1.8" fill="#f7f1e3"></circle>
+          <path d="M16 22 L15 31 C15 33 17 34 20 34 C23 34 25 33 25 31 L24 22 Z" fill="#f7f1e3"></path>
+        </svg>
+        <span class="logo-text">oomoonoor</span>
+      </a>
+      <!-- main links around the shop -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="products.html" aria-current="page">Price List</a>
+        <a href="index.html#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- pink lace edge under the header -->
+  <div class="lace-edge" aria-hidden="true"></div>
+
+  <!-- the top of the page, short and sweet -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <!-- little moon in the corner of the night sky -->
+      <div class="moon" aria-hidden="true"></div>
+      <h1 class="hero-title">Our Price List</h1>
+      <p class="hero-tagline">Handmade one-of-a-kind products and sewing patterns and notions</p>
+      <p class="hero-sub">Blah blah blah blah blah blah blah. Blah blah blah blah blah blah blah. Blah blah blah blah blah blah blah.</p>
+      <!-- placeholder AI photo for now, I need to replace it with the actual photo -->
+      <!-- the plate of pop tarts, same photo as my home page -->
+      <figure class="hero-figure">
+        <img class="hero-photo" src="images/hero-pop-tarts.jpg" alt="A plate of handmade crochet pop tart plushies in pink, chocolate, brown sugar, and purple" width="456" height="458">
+        <figcaption>A plate of handmade crochet pop tart plushies, fresh off the hook</figcaption>
+      </figure>
+      <p>
+        <a class="button" href="index.html#shop">See the whole shop &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- the main part of the page, this is where the table lives -->
+  <main>
+    <section class="price-list">
+      <div class="wrap">
+        <h2 class="section-title">Shop Prices</h2>
+        <p class="section-sub">Lovely handmade goods</p>
+
+        <!-- a little intro before the table so people know what they are looking at -->
+        <p>Everything here is made by hand, one stitch at a time, in small batches. No two plushies come out exactly the same, and that is the whole point. Take a look around, pick a favorite, and take home something sweet that nobody else has.</p>
+        <p>These little guys make the sweetest gifts. A pop tart for your best friend, a mushroom for your desk, a boba tea just because. Or keep one for yourself. You deserve something soft and cute too.</p>
+
+        <!-- this is the table with all my shop prices -->
+        <!-- on a small screen it scrolls sideways so nothing gets cut off -->
+        <div class="table-wrap">
+          <table class="prices">
+            <caption>Price list for everything in the oomoonoor shop right now</caption>
+            <!-- one column in the group for each column in the table -->
+            <colgroup>
+              <col class="col-product">
+              <col class="col-type">
+              <col class="col-price">
+              <col class="col-notes">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Product</th>
+                <th scope="col">Type</th>
+                <th scope="col">Price</th>
+                <th scope="col">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <img class="product-thumb" src="images/pop-tart-plush.jpg" alt="Crochet pop tart plush" width="64" height="64">
+                  Crochet Pop Tart Plush
+                </td>
+                <!-- five of my things are plushies, so this one cell stretches down all five rows -->
+                <td class="type-cell" rowspan="5">Plush</td>
+                <td class="price-cell">$18.00</td>
+                <td>Our best seller</td>
+              </tr>
+              <tr>
+                <td>
+                  <img class="product-thumb" src="images/strawberry-plush.jpg" alt="Strawberry plush" width="64" height="64">
+                  Strawberry Plush
+                </td>
+                <td class="price-cell">$16.00</td>
+                <td>Sweet and soft</td>
+              </tr>
+              <tr>
+                <td>
+                  <img class="product-thumb" src="images/mushroom-plush.jpg" alt="Mushroom plush" width="64" height="64">
+                  Mushroom Plush
+                </td>
+                <td class="price-cell">$14.00</td>
+                <td>A little woodland friend</td>
+              </tr>
+              <tr>
+                <td>
+                  <img class="product-thumb" src="images/boba-tea-plush.jpg" alt="Boba tea plush" width="64" height="64">
+                  Boba Tea Plush
+                </td>
+                <td class="price-cell">$20.00</td>
+                <td>Our tallest plush</td>
+              </tr>
+              <tr>
+                <td>
+                  <img class="product-thumb" src="images/avocado-plush.jpg" alt="Avocado plush" width="64" height="64">
+                  Avocado Plush
+                </td>
+                <td class="price-cell">$16.00</td>
+                <td>Cute and squishy</td>
+              </tr>
+              <tr>
+                <td>
+                  <img class="product-thumb" src="images/pop-tart-keychain.jpg" alt="Three crochet pop tart keychains held in a hand" width="64" height="63">
+                  Pop Tart Keychain
+                </td>
+                <td class="type-cell">Keychain</td>
+                <td class="price-cell">$12.00</td>
+                <td>The same pop tart, smaller</td>
+              </tr>
+            </tbody>
+            <!-- the bottom of the table, where I add everything up -->
+            <tfoot>
+              <tr>
+                <!-- this cell stretches across three columns so the total sits on the right -->
+                <td colspan="3">Total for one of everything</td>
+                <td class="price-cell">$96.00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <p>That is everything for now. I am always making something new, so come back soon and see what is fresh off the hook.</p>
+      </div>
+    </section>
+
+    <!-- the same six things from the table, in cards, so the page has
+         more than one way to look at them. one column on a phone,
+         two on a tablet, three on a bigger screen -->
+    <section class="featured">
+      <div class="wrap">
+        <h2 class="section-title">The Six Things I Make</h2>
+        <p class="section-sub">Same prices as the table, just easier to browse</p>
+        <div class="featured-grid">
+          <article class="featured-card">
+            <img src="images/pop-tart-plush.jpg" alt="Crochet pop tart plush" width="200" height="200">
+            <h3>Crochet Pop Tart Plush</h3>
+            <p class="featured-price">$18.00</p>
+            <p>Our best seller</p>
+          </article>
+          <article class="featured-card">
+            <img src="images/strawberry-plush.jpg" alt="Strawberry plush" width="200" height="200">
+            <h3>Strawberry Plush</h3>
+            <p class="featured-price">$16.00</p>
+            <p>Sweet and soft</p>
+          </article>
+          <article class="featured-card">
+            <img src="images/mushroom-plush.jpg" alt="Mushroom plush" width="200" height="200">
+            <h3>Mushroom Plush</h3>
+            <p class="featured-price">$14.00</p>
+            <p>A little woodland friend</p>
+          </article>
+          <article class="featured-card">
+            <img src="images/boba-tea-plush.jpg" alt="Boba tea plush" width="200" height="200">
+            <h3>Boba Tea Plush</h3>
+            <p class="featured-price">$20.00</p>
+            <p>Our tallest plush</p>
+          </article>
+          <article class="featured-card">
+            <img src="images/avocado-plush.jpg" alt="Avocado plush" width="200" height="200">
+            <h3>Avocado Plush</h3>
+            <p class="featured-price">$16.00</p>
+            <p>Cute and squishy</p>
+          </article>
+          <article class="featured-card">
+            <img src="images/pop-tart-keychain.jpg" alt="Three crochet pop tart keychains held in a hand" width="200" height="196">
+            <h3>Pop Tart Keychain</h3>
+            <p class="featured-price">$12.00</p>
+            <p>The same pop tart, smaller</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- a little bit about my shop, same words as my home page -->
+    <aside class="about-shop">
+      <div class="wrap">
+        <h2>About oomoonoor</h2>
+        <p>oomoonoor is our small family business where we share our love of crochet, sewing and making things by hand. Our shop features handmade crochet plushies and accessories, each with its own little personality.</p>
+        <p>We also love collecting beautiful fabrics and sewing patterns, which you can find in our eBay store.</p>
+        <p>We enjoy creating things that are a little different from what you find in ordinary stores, and we hope you find something here that makes you smile.</p>
+        <p>Thank you for visiting our little shop and supporting what we do!</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- pink lace edge above the footer -->
+  <div class="lace-edge" aria-hidden="true"></div>
+
+  <!-- the bottom of the page, same as my home page -->
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <!-- link out to my eBay store -->
+      <p class="ebay-link">
+        <a href="https://www.ebay.com/str/oomoonoor">Visit our eBay store &rarr;</a>
+      </p>
+      <p class="footer-links">
+        <a href="index.html#policies">Policies</a> &middot;
+        <a href="index.html#policies">Shipping</a> &middot;
+        <a href="index.html#policies">Returns</a> &middot;
+        <a href="#contact">Contact</a> &middot;
+        <a href="index.html#policies">Privacy Policy</a>
+      </p>
+      <p class="footer-note">&copy; 2026 oomoonoor &middot; Handcrafted with care</p>
+      <p class="footer-note">100% positive feedback &middot; 58 items sold &middot; Made with love in small batches</p>
+      <!-- every photo on this page is mine, I took them all myself -->
+      <p class="photo-credit">All the photos on this page are mine, I took them myself.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

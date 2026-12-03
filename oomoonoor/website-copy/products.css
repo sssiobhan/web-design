@@ -1,0 +1,548 @@
+/* ============================================================
+   oomoonoor — Handmade Crochet Shop
+   CS50A Assignment 12: Organizing Data
+   This is the price list page. Same look as my home page,
+   midnight blue and sage and dusty rose, so the whole
+   shop matches. All the colors live in :root below.
+   ============================================================ */
+
+/* ---------- Colors ---------- */
+:root {
+  --night: #101f3c;        /* deep midnight blue, header + hero + footer */
+  --night-soft: #1a2c4e;   /* a touch lighter midnight blue */
+  --cream: #f7f1e3;        /* warm cream, headings and text on dark */
+  --sage: #8fae8b;         /* sage green, accents and links on dark */
+  --sage-pale: #eef2e6;    /* pale sage, table stripes and type cells */
+  --rose: #c98a8a;         /* dusty rose, buttons and lace */
+  --rose-pale: #f7e8e6;    /* pale dusty rose, table stripes */
+  --teal-pale: #e3efec;    /* pale teal, about section */
+  --ink: #2f3a4a;          /* dark blue-grey, text on light */
+  --gold: #e8c87a;         /* soft gold, moon and small highlights */
+  --card-border: #e3d9c8;  /* thin border around the table cells */
+}
+
+/* ---------- Base: phones first ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--cream);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--sage);
+}
+
+/* keeps the content centered and not too wide */
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* headings use the fancy serif */
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: var(--night);
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+/* the logo sits centered on top, the links sit centered under it */
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* shop name in the header */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-mark {
+  width: 36px;
+  height: 36px;
+}
+
+.logo-text {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 30px;
+  color: var(--cream);
+}
+
+/* main navigation links */
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.main-nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 15px;
+  padding: 6px 8px;
+}
+
+.main-nav a:hover {
+  color: var(--sage);
+  text-decoration: underline;
+}
+
+/* the link for the page you are on right now */
+.main-nav a[aria-current="page"] {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+/* ---------- Pink lace edge ---------- */
+/* a row of dusty-rose dots that reads as a lace trim */
+.lace-edge {
+  height: 14px;
+  background-color: var(--night);
+  background-image: radial-gradient(circle at 8px 7px, var(--rose) 5px, transparent 6px);
+  background-size: 20px 14px;
+  background-repeat: repeat-x;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background-color: var(--night);
+  /* tiny stars scattered across the night sky */
+  background-image:
+    radial-gradient(1.5px 1.5px at 20px 30px, #ffffff 50%, transparent 51%),
+    radial-gradient(1px 1px at 80px 90px, #ffffff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 150px 50px, #ffffff 50%, transparent 51%),
+    radial-gradient(1px 1px at 220px 120px, #ffffff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 300px 40px, #ffffff 50%, transparent 51%),
+    radial-gradient(1px 1px at 380px 100px, #ffffff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 460px 60px, #ffffff 50%, transparent 51%),
+    radial-gradient(1px 1px at 540px 130px, #ffffff 50%, transparent 51%);
+  color: var(--cream);
+  text-align: center;
+  padding-top: 36px;
+  padding-bottom: 40px;
+}
+
+.hero-inner {
+  position: relative;
+}
+
+/* pale full moon in the corner of the hero */
+.moon {
+  position: absolute;
+  top: 0;
+  right: 8px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  opacity: 0.9;
+}
+
+.hero-title {
+  font-size: 44px;
+  margin: 0 0 8px 0;
+  color: var(--cream);
+}
+
+.hero-tagline {
+  font-size: 18px;
+  color: var(--sage);
+  margin: 0 0 6px 0;
+}
+
+.hero-sub {
+  font-size: 15px;
+  color: var(--cream);
+  max-width: 520px;
+  margin: 0 auto 24px auto;
+}
+
+/* the big pop tart photo */
+.hero-photo {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 26px auto;
+  border: 6px solid var(--cream);
+  border-radius: 14px;
+}
+
+/* figures hold a photo plus its caption */
+figure {
+  margin: 0;
+}
+
+.hero-figure {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.hero-figure figcaption {
+  color: var(--cream);
+  font-size: 15px;
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+/* dusty-rose button that links back to the shop */
+.button {
+  display: inline-block;
+  background-color: var(--rose);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 12px 26px;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #b57777;
+}
+
+/* ---------- Price list section ---------- */
+.price-list {
+  background-color: var(--cream);
+  padding-top: 44px;
+  padding-bottom: 48px;
+}
+
+.section-title {
+  font-size: 34px;
+  text-align: center;
+  margin: 0 0 6px 0;
+  color: var(--night);
+}
+
+.section-sub {
+  text-align: center;
+  margin: 0 0 30px 0;
+  color: var(--ink);
+}
+
+.price-list p {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ============================================================
+   The table. This is the whole point of the page.
+   ============================================================ */
+
+/* this wrapper lets the table scroll sideways on small
+   screens instead of squishing everything together */
+.table-wrap {
+  overflow-x: auto;
+  max-width: 860px;
+  margin: 28px auto;
+}
+
+.prices {
+  width: 100%;
+  min-width: 560px;
+  /* one clean border around the whole table */
+  border: 2px solid var(--night);
+  /* cells share one border line instead of doubling up */
+  border-collapse: collapse;
+  /* empty cells still show their background and border,
+     none of my cells are empty right now but I want it set */
+  empty-cells: show;
+  /* only matters when the borders are separate, but I keep
+     it at zero so the table stays tight either way */
+  border-spacing: 0;
+  background-color: #fffdf6;
+  color: var(--ink);
+}
+
+/* the caption sits under the table instead of on top */
+.prices caption {
+  caption-side: bottom;
+  text-align: left;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--ink);
+  padding-top: 10px;
+}
+
+/* header row: dark blue with cream words */
+.prices thead th {
+  background-color: var(--night);
+  color: var(--cream);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid var(--night);
+}
+
+/* every cell gets room to breathe and a thin border */
+.prices th,
+.prices td {
+  padding: 12px 14px;
+  border: 1px solid var(--card-border);
+  vertical-align: middle;
+}
+
+/* every other row gets a pale stripe so the rows are easy to follow */
+.prices tbody tr:nth-of-type(even) {
+  background-color: var(--sage-pale);
+}
+
+.prices tbody tr:nth-of-type(odd) {
+  background-color: #fffdf6;
+}
+
+/* the little product photos inside the table */
+.product-thumb {
+  display: inline-block;
+  width: 64px;
+  height: auto;
+  border-radius: 8px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* the type column. the plush cell stretches down five rows,
+   so it gets its own pale green color and sits in the middle */
+.prices td.type-cell {
+  background-color: var(--sage-pale);
+  text-align: center;
+  vertical-align: middle;
+  font-weight: bold;
+  color: var(--night);
+}
+
+/* prices line up on the right so the dollars all match up */
+.prices td.price-cell {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: bold;
+  color: var(--night);
+}
+
+/* the bottom row, where it all adds up. dark blue with cream words */
+.prices tfoot td {
+  background-color: var(--night);
+  color: var(--cream);
+  font-weight: bold;
+  font-size: 18px;
+  border: 1px solid var(--night);
+}
+
+/* the merged total cell stretches across three columns,
+   so its words sit on the right next to the number */
+.prices tfoot td[colspan="3"] {
+  text-align: right;
+}
+
+/* ============================================================
+   Featured cards. Same six things as the table, in cards.
+   One column on a phone, two on a tablet, three on a
+   bigger screen. The column counts live in the media
+   queries at the bottom of this file.
+   ============================================================ */
+.featured {
+  background-color: var(--cream);
+  padding-top: 8px;
+  padding-bottom: 48px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* one little card per thing in the shop */
+.featured-card {
+  background-color: #fffdf6;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+}
+
+/* the photo on top of each card */
+.featured-card img {
+  width: 200px;
+  margin: 0 auto 12px auto;
+  border-radius: 8px;
+}
+
+.featured-card h3 {
+  font-size: 20px;
+  color: var(--night);
+  margin: 0 0 4px 0;
+}
+
+/* the price on each card, big and bold */
+.featured-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--night);
+  margin: 0 0 4px 0;
+}
+
+.featured-card p {
+  margin: 0 0 4px 0;
+}
+
+/* ---------- Aside: about the shop ---------- */
+.about-shop {
+  background-color: var(--teal-pale);
+  padding-top: 36px;
+  padding-bottom: 36px;
+}
+
+.about-shop h2 {
+  text-align: center;
+}
+
+.about-shop p {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: var(--night);
+  color: var(--cream);
+  text-align: center;
+  padding-top: 34px;
+  padding-bottom: 34px;
+}
+
+/* link out to my eBay store */
+.ebay-link {
+  font-size: 20px;
+  margin: 0 0 16px 0;
+}
+
+.ebay-link a {
+  color: var(--cream);
+}
+
+.footer-links {
+  font-size: 14px;
+  margin: 0 0 12px 0;
+}
+
+.footer-links a {
+  color: var(--sage);
+  text-decoration: none;
+}
+
+.footer-note {
+  font-size: 14px;
+  color: var(--cream);
+  margin: 4px 0;
+}
+
+/* who took the photos on this page, me */
+.photo-credit {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--sage);
+  margin: 12px 0 0 0;
+}
+
+/* ============================================================
+   Bigger screens: tablets, 768px and up.
+   Two card columns, bigger hero title, roomier table.
+   ============================================================ */
+@media (min-width: 768px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-title {
+    font-size: 60px;
+  }
+
+  .hero-tagline {
+    font-size: 20px;
+  }
+
+  .prices th,
+  .prices td {
+    padding: 14px 18px;
+  }
+}
+
+/* ============================================================
+   Small laptops, 992px and up.
+   Three card columns, roomier header, bigger nav text.
+   ============================================================ */
+@media (min-width: 992px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .hero-title {
+    font-size: 72px;
+  }
+
+  .main-nav a {
+    font-size: 16px;
+    padding: 6px 12px;
+  }
+}
+
+/* ============================================================
+   Wide screens, 1200px and up.
+   Three card columns stay, wider content, bigger moon,
+   taller hero.
+   ============================================================ */
+@media (min-width: 1200px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .wrap {
+    max-width: 1200px;
+  }
+
+  .hero {
+    padding-top: 52px;
+    padding-bottom: 56px;
+  }
+
+  .moon {
+    width: 76px;
+    height: 76px;
+  }
+
+  .hero-photo {
+    max-width: 520px;
+  }
+}
