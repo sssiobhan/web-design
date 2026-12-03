@@ -2,24 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- this makes the page fit right on phones and tablets -->
+  <!-- Makes the page scale correctly on phones and tablets -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Price List — oomoonoor Handmade Crochet Shop</title>
-  <!-- short description for search engines and link previews -->
-  <meta name="description" content="oomoonoor price list — handmade crochet plushies and accessories, all in one table. Crochet pop tarts, keychains, strawberry, mushroom, boba tea and avocado plushies.">
-  <!-- fancy serif for the shop name and headings, Georgia is the backup -->
+  <!-- Short description for search engines and link previews -->
+  <meta name="description" content="oomoonoor — handmade crochet plushies and accessories, cottagecore style. Crochet pop tarts, keychains, strawberry, mushroom, boba tea and avocado plushies.">
+  <!-- Elegant serif for the shop name and headings, with Georgia as the fallback -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
-  <!-- all of the styling for this page lives in this one file -->
+  <!-- All of the page styling lives in this one file -->
   <link rel="stylesheet" href="products.css">
 </head>
 <body>
 
-  <!-- top bar with the shop name and the main links, same as my home page -->
+  <!-- ============ Top bar: shop name and main links ============ -->
   <header class="site-header">
     <div class="wrap header-inner">
-      <!-- little mushroom next to the shop name -->
+      <!-- Small mushroom mark next to the shop name -->
       <a class="logo" href="index.html">
         <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
           <path d="M20 6 C10 6 4 13 4 19 C4 21 6 22 8 22 L32 22 C34 22 36 21 36 19 C36 13 30 6 20 6 Z" fill="#c98a8a"></path>
@@ -30,42 +30,42 @@
         </svg>
         <span class="logo-text">oomoonoor</span>
       </a>
-      <!-- main links around the shop -->
+      <!-- Main navigation -->
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="index.html#shop">Shop</a>
-        <a href="products.html" aria-current="page">Price List</a>
-        <a href="index.html#about">About</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#policies">Policies</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- pink lace edge under the header -->
+  <!-- Pink lace edge under the header -->
   <div class="lace-edge" aria-hidden="true"></div>
 
-  <!-- the top of the page, short and sweet -->
+  <!-- ============ Hero: shop name, tagline, pop tart photo ============ -->
   <section class="hero">
     <div class="wrap hero-inner">
-      <!-- little moon in the corner of the night sky -->
+      <!-- Little moon in the corner of the night sky -->
       <div class="moon" aria-hidden="true"></div>
-      <h1 class="hero-title">Our Price List</h1>
+      <h1 class="hero-title">oomoonoor</h1>
       <p class="hero-tagline">Handmade one-of-a-kind products and sewing patterns and notions</p>
       <p class="hero-sub">Blah blah blah blah blah blah blah. Blah blah blah blah blah blah blah. Blah blah blah blah blah blah blah.</p>
       <!-- placeholder AI photo for now, I need to replace it with the actual photo -->
-      <!-- the plate of pop tarts, same photo as my home page -->
       <figure class="hero-figure">
         <img class="hero-photo" src="images/hero-pop-tarts.jpg" alt="A plate of handmade crochet pop tart plushies in pink, chocolate, brown sugar, and purple" width="456" height="458">
         <figcaption>A plate of handmade crochet pop tart plushies, fresh off the hook</figcaption>
       </figure>
       <p>
-        <a class="button" href="index.html#shop">See the whole shop &rarr;</a>
+        <a class="button" href="#shop">Shop Crochet Collection &rarr;</a>
       </p>
     </div>
   </section>
 
-  <!-- the main part of the page, this is where the table lives -->
+  <!-- ============ Best sellers: the six products ============ -->
   <main>
+    <!-- ============ Price list: the whole shop in one table ============ -->
     <section class="price-list">
       <div class="wrap">
         <h2 class="section-title">Shop Prices</h2>
@@ -80,7 +80,6 @@
         <div class="table-wrap">
           <table class="prices">
             <caption>Price list for everything in the oomoonoor shop right now</caption>
-            <!-- one column in the group for each column in the table -->
             <colgroup>
               <col class="col-product">
               <col class="col-type">
@@ -163,55 +162,65 @@
       </div>
     </section>
 
-    <!-- the same six things from the table, in cards, so the page has
-         more than one way to look at them. one column on a phone,
-         two on a tablet, three on a bigger screen -->
-    <section class="featured">
+    <section class="shop" id="shop">
       <div class="wrap">
-        <h2 class="section-title">The Six Things I Make</h2>
-        <p class="section-sub">Same prices as the table, just easier to browse</p>
-        <div class="featured-grid">
-          <article class="featured-card">
-            <img src="images/pop-tart-plush.jpg" alt="Crochet pop tart plush" width="200" height="200">
+        <h2 class="section-title">Best Sellers</h2>
+        <p class="section-sub">Handcrafted crochet plushies &amp; accessories, made with care and charm</p>
+
+        <div class="product-grid">
+
+          <!-- Product 1: Crochet Pop Tart Plush -->
+          <article class="product-card">
+            <figure>
+              <img src="images/pop-tart-plush.jpg" alt="Crochet pop tart plush" width="600" height="600">
+              <figcaption>Crochet Pop Tart Plush, $18.00</figcaption>
+            </figure>
             <h3>Crochet Pop Tart Plush</h3>
-            <p class="featured-price">$18.00</p>
-            <p>Our best seller</p>
+            <p class="price">$18.00 USD</p>
+            <p><span class="stock">In stock</span></p>
           </article>
-          <article class="featured-card">
-            <img src="images/strawberry-plush.jpg" alt="Strawberry plush" width="200" height="200">
-            <h3>Strawberry Plush</h3>
-            <p class="featured-price">$16.00</p>
-            <p>Sweet and soft</p>
-          </article>
-          <article class="featured-card">
-            <img src="images/mushroom-plush.jpg" alt="Mushroom plush" width="200" height="200">
-            <h3>Mushroom Plush</h3>
-            <p class="featured-price">$14.00</p>
-            <p>A little woodland friend</p>
-          </article>
-          <article class="featured-card">
-            <img src="images/boba-tea-plush.jpg" alt="Boba tea plush" width="200" height="200">
-            <h3>Boba Tea Plush</h3>
-            <p class="featured-price">$20.00</p>
-            <p>Our tallest plush</p>
-          </article>
-          <article class="featured-card">
-            <img src="images/avocado-plush.jpg" alt="Avocado plush" width="200" height="200">
-            <h3>Avocado Plush</h3>
-            <p class="featured-price">$16.00</p>
-            <p>Cute and squishy</p>
-          </article>
-          <article class="featured-card">
-            <img src="images/pop-tart-keychain.jpg" alt="Three crochet pop tart keychains held in a hand" width="200" height="196">
+
+          <!-- Product 2: Pop Tart Keychain -->
+          <article class="product-card">
+            <img src="images/pop-tart-keychain.jpg" alt="Three crochet pop tart keychains held in a hand" width="464" height="455">
             <h3>Pop Tart Keychain</h3>
-            <p class="featured-price">$12.00</p>
-            <p>The same pop tart, smaller</p>
+            <p class="price">$12.00 USD</p>
           </article>
+
+          <!-- Product 3: Strawberry Plush -->
+          <article class="product-card">
+            <img src="images/strawberry-plush.jpg" alt="Strawberry plush photo coming soon" width="600" height="600">
+            <h3>Strawberry Plush</h3>
+            <p class="price">$16.00 USD</p>
+          </article>
+
+          <!-- Product 4: Mushroom Plush -->
+          <article class="product-card">
+            <img src="images/mushroom-plush.jpg" alt="Mushroom plush photo coming soon" width="600" height="600">
+            <h3>Mushroom Plush</h3>
+            <p class="price">$14.00 USD</p>
+            <p><span class="stock">In stock</span></p>
+          </article>
+
+          <!-- Product 5: Boba Tea Plush -->
+          <article class="product-card">
+            <img src="images/boba-tea-plush.jpg" alt="Boba tea plush photo coming soon" width="600" height="600">
+            <h3>Boba Tea Plush</h3>
+            <p class="price">$20.00 USD</p>
+          </article>
+
+          <!-- Product 6: Avocado Plush -->
+          <article class="product-card">
+            <img src="images/avocado-plush.jpg" alt="Avocado plush photo coming soon" width="600" height="600">
+            <h3>Avocado Plush</h3>
+            <p class="price">$16.00 USD</p>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- a little bit about my shop, same words as my home page -->
+    <!-- ============ Aside: about the shop ============ -->
     <aside class="about-shop">
       <div class="wrap">
         <h2>About oomoonoor</h2>
@@ -221,28 +230,36 @@
         <p>Thank you for visiting our little shop and supporting what we do!</p>
       </div>
     </aside>
+
+    <!-- ============ Community: follow the shop ============ -->
+    <section class="community" id="about">
+      <div class="wrap">
+        <h2 class="section-title">Join our cozy community</h2>
+        <p>Follow for new creations, seasonal collections &amp; cozy cottage inspiration</p>
+        <p class="handle">@oomoonoor</p>
+      </div>
+    </section>
   </main>
 
-  <!-- pink lace edge above the footer -->
+  <!-- Pink lace edge above the footer -->
   <div class="lace-edge" aria-hidden="true"></div>
 
-  <!-- the bottom of the page, same as my home page -->
+  <!-- ============ Footer: eBay link, shop info ============ -->
   <footer class="site-footer" id="contact">
     <div class="wrap">
-      <!-- link out to my eBay store -->
+      <!-- Link out to the oomoonoor eBay store -->
       <p class="ebay-link">
         <a href="https://www.ebay.com/str/oomoonoor">Visit our eBay store &rarr;</a>
       </p>
-      <p class="footer-links">
-        <a href="index.html#policies">Policies</a> &middot;
-        <a href="index.html#policies">Shipping</a> &middot;
-        <a href="index.html#policies">Returns</a> &middot;
+      <p class="footer-links" id="policies">
+        <a href="#policies">Policies</a> &middot;
+        <a href="#policies">Shipping</a> &middot;
+        <a href="#policies">Returns</a> &middot;
         <a href="#contact">Contact</a> &middot;
-        <a href="index.html#policies">Privacy Policy</a>
+        <a href="#policies">Privacy Policy</a>
       </p>
       <p class="footer-note">&copy; 2026 oomoonoor &middot; Handcrafted with care</p>
       <p class="footer-note">100% positive feedback &middot; 58 items sold &middot; Made with love in small batches</p>
-      <!-- every photo on this page is mine, I took them all myself -->
       <p class="photo-credit">All the photos on this page are mine, I took them myself.</p>
     </div>
   </footer>
