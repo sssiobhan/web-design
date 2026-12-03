@@ -67,11 +67,11 @@ h1, h2, h3 {
   padding-bottom: 14px;
 }
 
+/* the logo sits centered on top, the links sit centered under it */
 .header-inner {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
   gap: 10px;
 }
 
@@ -98,6 +98,7 @@ h1, h2, h3 {
 .main-nav {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 6px;
 }
 
@@ -269,6 +270,9 @@ figure {
   border: 2px solid var(--night);
   /* cells share one border line instead of doubling up */
   border-collapse: collapse;
+  /* empty cells still show their background and border,
+     none of my cells are empty right now but I want it set */
+  empty-cells: show;
   /* only matters when the borders are separate, but I keep
      it at zero so the table stays tight either way */
   border-spacing: 0;
@@ -357,6 +361,60 @@ figure {
   text-align: right;
 }
 
+/* ============================================================
+   Featured cards. Same six things as the table, in cards.
+   One column on a phone, two on a tablet, three on a
+   bigger screen. The column counts live in the media
+   queries at the bottom of this file.
+   ============================================================ */
+.featured {
+  background-color: var(--cream);
+  padding-top: 8px;
+  padding-bottom: 48px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* one little card per thing in the shop */
+.featured-card {
+  background-color: #fffdf6;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+}
+
+/* the photo on top of each card */
+.featured-card img {
+  width: 200px;
+  margin: 0 auto 12px auto;
+  border-radius: 8px;
+}
+
+.featured-card h3 {
+  font-size: 20px;
+  color: var(--night);
+  margin: 0 0 4px 0;
+}
+
+/* the price on each card, big and bold */
+.featured-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--night);
+  margin: 0 0 4px 0;
+}
+
+.featured-card p {
+  margin: 0 0 4px 0;
+}
+
 /* ---------- Aside: about the shop ---------- */
 .about-shop {
   background-color: var(--teal-pale);
@@ -410,11 +468,23 @@ figure {
   margin: 4px 0;
 }
 
+/* who took the photos on this page, me */
+.photo-credit {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--sage);
+  margin: 12px 0 0 0;
+}
+
 /* ============================================================
    Bigger screens: tablets, 768px and up.
-   Bigger hero title, roomier table.
+   Two card columns, bigger hero title, roomier table.
    ============================================================ */
 @media (min-width: 768px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .hero-title {
     font-size: 60px;
   }
@@ -431,9 +501,13 @@ figure {
 
 /* ============================================================
    Small laptops, 992px and up.
-   Roomier header, bigger nav text.
+   Three card columns, roomier header, bigger nav text.
    ============================================================ */
 @media (min-width: 992px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
   .hero-title {
     font-size: 72px;
   }
@@ -446,9 +520,14 @@ figure {
 
 /* ============================================================
    Wide screens, 1200px and up.
-   Wider content, bigger moon, taller hero.
+   Three card columns stay, wider content, bigger moon,
+   taller hero.
    ============================================================ */
 @media (min-width: 1200px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
   .wrap {
     max-width: 1200px;
   }
